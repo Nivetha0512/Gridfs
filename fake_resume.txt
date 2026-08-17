@@ -1,0 +1,9 @@
+name: Ravi
+department: CS
+skills: python
+Experience:
+Fresher
+Career Objective:
+To obtain a software development position where I can use my programming
+and database skills to build useful applications.
+
